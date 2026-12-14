@@ -17,10 +17,10 @@ The command waits for its turn, waits until 9,000 MB is free, then runs. Its out
 ## Install
 
 ```
-pip install git+https://github.com/rocity/gpubaton
+pip install gpubaton
 ```
 
-Or copy [src/gpubaton.py](src/gpubaton.py) into your project. It needs Python 3.10 or later. VRAM checks use
+Or copy [src/gpubaton.py](https://github.com/rocity/gpubaton/blob/main/src/gpubaton.py) into your project. It needs Python 3.10 or later. VRAM checks use
 `nvidia-smi`. Without it, jobs still take turns, but nothing checks the VRAM.
 
 ## Use
